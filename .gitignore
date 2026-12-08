@@ -1,0 +1,46 @@
+# Third-party plugins (paid, not redistributable)
+dependiencies/
+dependencies/
+libs/
+*.jar
+*.zip
+*.rar
+*.7z
+
+# Plugin data exported from or copied off a server
+plugins/ItemsAdder/
+plugins/CosmeticsCore/
+plugins/ModelEngine/
+plugins/MythicMobs/
+server/
+world*/
+*.log
+logs/
+
+# Secrets and private config
+.env
+.env.*
+*.key
+*.pem
+*.token
+secrets/
+private/
+
+# Build output
+build/
+.gradle/
+out/
+target/
+__pycache__/
+*.class
+
+# Editor and OS files
+.idea/
+.vscode/
+*.iml
+*.bak
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+*.lnk

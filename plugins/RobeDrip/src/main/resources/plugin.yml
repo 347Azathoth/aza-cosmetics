@@ -1,0 +1,20 @@
+name: RobeDrip
+version: 1.0.0
+main: me.aza347.robedrip.RobeDrip
+api-version: '1.21'
+author: 347Aza
+description: Dripping blood or slime particles falling from under the player wearing the robe cosmetic.
+
+commands:
+  robedrip:
+    description: Toggle the dripping effect
+    usage: /<command> <on|off|toggle|status|reload>
+    aliases: [drip]
+
+permissions:
+  robedrip.use:
+    description: Player gets the dripping effect
+    default: false
+  robedrip.admin:
+    description: Allows reloading the config
+    default: op

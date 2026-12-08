@@ -1,0 +1,41 @@
+# Glowny przelacznik efektu.
+enabled: true
+
+# Gracze, ktorzy maja efekt bez uprawnienia (nick, wielkosc liter bez znaczenia).
+# Inni gracze potrzebuja uprawnienia robedrip.use.
+owners:
+  - 347Aza
+
+# Kolor kropli (hex). Krew: "#7A0C12", zielona maz: "#3FA03A", czarna maz: "#120A14".
+color: "#7A0C12"
+
+# Wielkosc kropli (0.2 - 4.0).
+drop-size: 1.3
+
+# Srednia liczba nowych kropli na tick (20 tickow = 1 sekunda). 0.6 = ok. 12 kropli na sekunde.
+drops-per-tick: 0.6
+
+# Promien w blokach wokol gracza, w ktorym pojawiaja sie krople.
+radius: 1.2
+
+# Wysokosc nad stopami gracza, z ktorej krople zaczynaja spadac.
+start-height: 0.9
+
+# Przyspieszenie spadania (bloki na tick^2). Mniejsza wartosc = wolniejsza, gestsza maz.
+gravity: 0.03
+
+# Maksymalna droga spadania w blokach, gdy pod graczem nie ma ziemi.
+max-fall: 24.0
+
+# Nie pokazuj efektu, gdy gracz ma niewidzialnosc.
+hide-when-invisible: true
+
+# Rozbryzg przy uderzeniu o ziemie.
+splash:
+  particles: 6
+  block: REDSTONE_BLOCK   # dla zielonej mazi np. SLIME_BLOCK
+
+# Plama, ktora pojawia sie na chwile w miejscu uderzenia.
+puddle:
+  particles: 3
+  radius: 0.25
