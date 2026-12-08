@@ -1,0 +1,13 @@
+cosmetics:
+  gm_robe:
+    enabled: true
+    display_name: "<red>GM Robe"
+    type: BODY_ITEM
+    model:
+      gui: aza:gm_robe
+      normal: aza:gm_robe
+      normal_2: aza:gm_robe_normal_2
+      self: aza:gm_robe_self
+      self_2: aza:gm_robe_self_2
+    dye:
+      enabled: false

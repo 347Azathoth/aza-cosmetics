@@ -1,0 +1,27 @@
+info:
+  namespace: aza
+items:
+  gm_robe:
+    display_name: "GM Robe"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: body/gm_robe
+  gm_robe_normal_2:
+    display_name: "GM Robe"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: body/gm_robe_normal_2
+  gm_robe_self:
+    display_name: "GM Robe"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: body/gm_robe_self
+  gm_robe_self_2:
+    display_name: "GM Robe"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: body/gm_robe_self_2

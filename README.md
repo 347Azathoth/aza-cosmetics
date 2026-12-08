@@ -15,9 +15,9 @@ Blockbench cosmetics for Minecraft servers running CosmeticsCore, plus the small
 
 A faceless hooded robe with wide sleeves, white gloves and a floating `347Aza` name tag above the hood.
 
-- 16 cubes, one 256x256 texture
+- 31 cubes, one 512x512 texture
 - Java Block/Item format, every element stays inside the -16..32 model bounds
-- `head` display scale is set to 4, which works out to roughly 12 blocks tall in game
+- One body from the shoulders to the hem, slanted panels on all four sides and a closed hem underneath
 
 Files:
 
@@ -25,40 +25,45 @@ Files:
 - `gm_robe.json` - exported Java item model
 - `gm_robe.png` - texture
 - `preview/` - screenshots
+- `backup-v4/` - the earlier, flatter version of the model
 
-More views: [angle](cosmetics/gm-robe/preview/angle.png), [back](cosmetics/gm-robe/preview/back.png).
+More views: [angle](cosmetics/gm-robe/preview/angle.png), [side](cosmetics/gm-robe/preview/side.png), [back](cosmetics/gm-robe/preview/back.png).
+
+Ready-to-upload server files (ItemsAdder pack and CosmeticsCore entry, sized to the player) are in [`server-files`](server-files/INSTALL.md).
 
 ### Adding it to a server
 
-Requirements: [CosmeticsCore](https://cosmeticscore.devs.beer/), ItemsAdder and the CosmeticsCore Editor extension for Blockbench.
+Requirements: [CosmeticsCore](https://cosmeticscore.devs.beer/) (with ProtocolLib) and ItemsAdder.
 
-1. Open `gm_robe.bbmodel` in Blockbench.
-2. Use the `CosmeticsCore` menu to preview the model on the player and adjust its position. Keep the scale equal on all three axes (4 is the maximum).
-3. Export the body cosmetic variants into your `plugins` folder.
-4. Run `/iazip`, send the resource pack to players, then `/cosmeticsconfig cosmetics reload`.
+1. Copy the `plugins` folder from [`server-files`](server-files) into the server root.
+2. Run `/iazip`, then `/cosmeticsconfig cosmetics reload`.
+3. Equip it from `/cosmetics`, or with `/cosmetics <player> add gm_robe`.
 
-Example entry in `plugins/CosmeticsCore/cosmetics/`:
+The entry that ends up in `plugins/CosmeticsCore/cosmetics/aza/gm_robe.yml`:
 
 ```yaml
 cosmetics:
-  cosmetics_gm_robe:
+  gm_robe:
     enabled: true
     display_name: "<red>GM Robe"
     type: BODY_ITEM
     model:
-      wear: cosmetics:gm_robe
-      gui: cosmetics:gm_robe
+      gui: aza:gm_robe
+      normal: aza:gm_robe
+      normal_2: aza:gm_robe_normal_2
+      self: aza:gm_robe_self
+      self_2: aza:gm_robe_self_2
 ```
 
-CosmeticsCore has no size or height option in its config. Both come from the model, so change them in Blockbench and export again.
+CosmeticsCore has no size or height option in its config. Both come from the `display.head` block of the model files; [INSTALL.md](server-files/INSTALL.md) explains how to change them.
 
 ### Restricting it to one player
 
 Give the permissions to a single player and to no group:
 
 ```
-/lp user <player> permission set cosmeticscore.user.cosmetics.wear.cosmetics_gm_robe true
-/lp user <player> permission set cosmeticscore.user.cosmetics.seeingui.cosmetics_gm_robe true
+/lp user <player> permission set cosmeticscore.user.cosmetics.wear.gm_robe true
+/lp user <player> permission set cosmeticscore.user.cosmetics.seeingui.gm_robe true
 ```
 
 ## RobeDrip
